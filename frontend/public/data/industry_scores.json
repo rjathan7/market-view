@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "industries": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Sector Holdings",
       "num_stocks": 1,
       "breadth": 100.0,
@@ -17,7 +17,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Integrated Telecommunication Services",
       "num_stocks": 2,
       "breadth": 75.0,
@@ -32,7 +32,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadcasting",
       "num_stocks": 3,
       "breadth": 83.3333333333,
@@ -47,14 +47,14 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "num_stocks": 8,
       "breadth": 81.25,
       "trend": 72.4409448819,
       "momentum": 82.6771653543,
-      "stability": 64.5669291339,
-      "health_score": 75.9965551181,
+      "stability": 63.7795275591,
+      "health_score": 75.8390748031,
       "pct_above_ma200": 100.0,
       "pct_near_52w_low": 0.0,
       "avg_1d_return": 0.0112464563,
@@ -62,7 +62,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Storage & Transportation",
       "num_stocks": 4,
       "breadth": 75.0,
@@ -77,7 +77,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Telecom Tower REITs",
       "num_stocks": 3,
       "breadth": 50.0,
@@ -92,7 +92,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "num_stocks": 6,
       "breadth": 75.0,
@@ -107,7 +107,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care REITs",
       "num_stocks": 3,
       "breadth": 66.6666666667,
@@ -122,7 +122,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Water Utilities",
       "num_stocks": 1,
       "breadth": 100.0,
@@ -137,7 +137,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Conglomerates",
       "num_stocks": 2,
       "breadth": 75.0,
@@ -152,7 +152,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial REITs",
       "num_stocks": 1,
       "breadth": 50.0,
@@ -167,7 +167,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automobile Manufacturers",
       "num_stocks": 3,
       "breadth": 66.6666666667,
@@ -182,7 +182,7 @@
       "trend_arrow": "flat"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Independent Power Producers & Energy Traders",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -197,7 +197,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "num_stocks": 6,
       "breadth": 58.3333333333,
@@ -212,7 +212,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Facilities",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -227,7 +227,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Distributors",
       "num_stocks": 4,
       "breadth": 75.0,
@@ -242,7 +242,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Manufacturing Services",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -257,7 +257,7 @@
       "trend_arrow": "flat"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "num_stocks": 12,
       "breadth": 41.6666666667,
@@ -272,7 +272,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Internet Services & Infrastructure",
       "num_stocks": 3,
       "breadth": 50.0,
@@ -287,7 +287,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Distributors",
       "num_stocks": 1,
       "breadth": 50.0,
@@ -302,7 +302,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Support Services",
       "num_stocks": 3,
       "breadth": 66.6666666667,
@@ -317,7 +317,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Other Specialized REITs",
       "num_stocks": 1,
       "breadth": 50.0,
@@ -332,7 +332,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Movies & Entertainment",
       "num_stocks": 5,
       "breadth": 70.0,
@@ -347,7 +347,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Heavy Electrical Equipment",
       "num_stocks": 1,
       "breadth": 50.0,
@@ -362,7 +362,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Real Estate Services",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -377,7 +377,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Single-Family Residential REITs",
       "num_stocks": 1,
       "breadth": 50.0,
@@ -392,22 +392,22 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Air Freight & Logistics",
       "num_stocks": 4,
       "breadth": 50.0,
-      "trend": 60.6299212598,
+      "trend": 59.0551181102,
       "momentum": 56.6929133858,
-      "stability": 63.7795275591,
-      "health_score": 56.7519685039,
+      "stability": 65.3543307087,
+      "health_score": 56.6732283465,
       "pct_above_ma200": 50.0,
       "pct_near_52w_low": 0.0,
-      "avg_1d_return": 0.0125643205,
+      "avg_1d_return": 0.0086744139,
       "sector": "Industrials",
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Personal Care Products",
       "num_stocks": 3,
       "breadth": 50.0,
@@ -422,7 +422,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Data Processing & Outsourced Services",
       "num_stocks": 1,
       "breadth": 50.0,
@@ -437,7 +437,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Components",
       "num_stocks": 3,
       "breadth": 33.3333333333,
@@ -452,7 +452,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Equipment & Instruments",
       "num_stocks": 4,
       "breadth": 37.5,
@@ -467,7 +467,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Steel",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -482,7 +482,22 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "industry": "Restaurants",
+      "num_stocks": 6,
+      "breadth": 58.3333333333,
+      "trend": 59.842519685,
+      "momentum": 22.0472440945,
+      "stability": 69.2913385827,
+      "health_score": 53.6450131234,
+      "pct_above_ma200": 100.0,
+      "pct_near_52w_low": 0.0,
+      "avg_1d_return": -0.0084546869,
+      "sector": "Consumer Discretionary",
+      "trend_arrow": "decelerating"
+    },
+    {
+      "date": "2026-12-23",
       "industry": "Health Care Services",
       "num_stocks": 5,
       "breadth": 40.0,
@@ -497,22 +512,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
-      "industry": "Restaurants",
-      "num_stocks": 6,
-      "breadth": 58.3333333333,
-      "trend": 59.0551181102,
-      "momentum": 22.0472440945,
-      "stability": 69.2913385827,
-      "health_score": 53.4481627297,
-      "pct_above_ma200": 100.0,
-      "pct_near_52w_low": 0.0,
-      "avg_1d_return": -0.0084546869,
-      "sector": "Consumer Discretionary",
-      "trend_arrow": "decelerating"
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Self-Storage REITs",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -527,7 +527,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Technology",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -542,7 +542,7 @@
       "trend_arrow": "flat"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Food Retail",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -557,7 +557,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "num_stocks": 9,
       "breadth": 50.0,
@@ -572,7 +572,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Environmental & Facilities Services",
       "num_stocks": 4,
       "breadth": 50.0,
@@ -587,7 +587,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "num_stocks": 9,
       "breadth": 27.7777777778,
@@ -602,7 +602,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction & Engineering",
       "num_stocks": 4,
       "breadth": 37.5,
@@ -617,7 +617,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cable & Satellite",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -632,7 +632,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Managed Health Care",
       "num_stocks": 4,
       "breadth": 25.0,
@@ -647,7 +647,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Home Entertainment",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -662,7 +662,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Media & Services",
       "num_stocks": 3,
       "breadth": 16.6666666667,
@@ -677,7 +677,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "num_stocks": 6,
       "breadth": 33.3333333333,
@@ -692,7 +692,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Data Center REITs",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -707,7 +707,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "num_stocks": 15,
       "breadth": 20.0,
@@ -722,7 +722,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Human Resource & Employment Services",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -737,7 +737,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "num_stocks": 6,
       "breadth": 41.6666666667,
@@ -752,7 +752,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "num_stocks": 8,
       "breadth": 50.0,
@@ -767,7 +767,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Publishing",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -782,7 +782,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "num_stocks": 14,
       "breadth": 25.0,
@@ -797,7 +797,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Advertising",
       "num_stocks": 2,
       "breadth": 50.0,
@@ -812,7 +812,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "num_stocks": 16,
       "breadth": 34.375,
@@ -827,7 +827,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "num_stocks": 8,
       "breadth": 31.25,
@@ -842,7 +842,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "num_stocks": 15,
       "breadth": 26.6666666667,
@@ -857,7 +857,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "num_stocks": 14,
       "breadth": 32.1428571429,
@@ -872,7 +872,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Household Products",
       "num_stocks": 4,
       "breadth": 37.5,
@@ -887,7 +887,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Refining & Marketing",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -902,7 +902,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "num_stocks": 9,
       "breadth": 33.3333333333,
@@ -917,7 +917,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "num_stocks": 6,
       "breadth": 16.6666666667,
@@ -932,7 +932,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Trading Companies & Distributors",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -947,7 +947,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Tobacco",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -962,7 +962,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialized Consumer Services",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -977,7 +977,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Electronics",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -992,7 +992,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "num_stocks": 12,
       "breadth": 4.1666666667,
@@ -1007,7 +1007,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Copper",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1022,7 +1022,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Fertilizers & Agricultural Chemicals",
       "num_stocks": 3,
       "breadth": 16.6666666667,
@@ -1037,7 +1037,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Gold",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1052,14 +1052,14 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Integrated Oil & Gas",
       "num_stocks": 2,
       "breadth": 0.0,
       "trend": 36.2204724409,
       "momentum": 72.4409448819,
-      "stability": 65.3543307087,
-      "health_score": 36.6141732283,
+      "stability": 64.5669291339,
+      "health_score": 36.4566929134,
       "pct_above_ma200": 50.0,
       "pct_near_52w_low": 0.0,
       "avg_1d_return": 0.01442549,
@@ -1067,14 +1067,14 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Materials",
       "num_stocks": 3,
       "breadth": 33.3333333333,
-      "trend": 59.842519685,
+      "trend": 60.6299212598,
       "momentum": 17.3228346457,
       "stability": 30.7086614173,
-      "health_score": 36.2335958005,
+      "health_score": 36.4304461942,
       "pct_above_ma200": 33.3333333333,
       "pct_near_52w_low": 0.0,
       "avg_1d_return": 0.0094217402,
@@ -1082,7 +1082,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
       "num_stocks": 4,
       "breadth": 0.0,
@@ -1097,7 +1097,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Office REITs",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -1112,7 +1112,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Research & Consulting Services",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -1127,7 +1127,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Retail REITs",
       "num_stocks": 5,
       "breadth": 10.0,
@@ -1142,7 +1142,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Wireless Telecommunication Services",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -1157,7 +1157,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "num_stocks": 12,
       "breadth": 8.3333333333,
@@ -1172,7 +1172,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "num_stocks": 7,
       "breadth": 0.0,
@@ -1187,7 +1187,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Rail Transportation",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -1202,7 +1202,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "IT Consulting & Other Services",
       "num_stocks": 4,
       "breadth": 12.5,
@@ -1217,7 +1217,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Staples Merchandise Retail",
       "num_stocks": 5,
       "breadth": 20.0,
@@ -1232,7 +1232,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "num_stocks": 7,
       "breadth": 21.4285714286,
@@ -1247,7 +1247,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automotive Parts & Equipment",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1262,7 +1262,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "num_stocks": 8,
       "breadth": 0.0,
@@ -1277,7 +1277,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-line Insurance",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -1292,7 +1292,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Gas Utilities",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1307,7 +1307,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Equipment & Services",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -1322,7 +1322,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadline Retail",
       "num_stocks": 2,
       "breadth": 25.0,
@@ -1337,7 +1337,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductor Materials & Equipment",
       "num_stocks": 5,
       "breadth": 0.0,
@@ -1352,7 +1352,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Food Distributors",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1367,7 +1367,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "num_stocks": 7,
       "breadth": 14.2857142857,
@@ -1382,7 +1382,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
       "num_stocks": 4,
       "breadth": 0.0,
@@ -1397,7 +1397,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Gases",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1412,7 +1412,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotel & Resort REITs",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1427,7 +1427,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Reinsurance",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1442,7 +1442,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automotive Retail",
       "num_stocks": 3,
       "breadth": 16.6666666667,
@@ -1457,7 +1457,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Metal, Glass & Plastic Containers",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1472,7 +1472,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Finance",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -1487,7 +1487,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "num_stocks": 9,
       "breadth": 0.0,
@@ -1502,7 +1502,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "num_stocks": 6,
       "breadth": 0.0,
@@ -1517,7 +1517,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Casinos & Gaming",
       "num_stocks": 3,
       "breadth": 33.3333333333,
@@ -1532,7 +1532,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Agricultural & Farm Machinery",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1547,7 +1547,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Home Improvement Retail",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1562,7 +1562,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cargo Ground Transportation",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -1577,7 +1577,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Passenger Ground Transportation",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1592,7 +1592,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homefurnishing Retail",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1607,7 +1607,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Commodity Chemicals",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1622,7 +1622,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Passenger Airlines",
       "num_stocks": 3,
       "breadth": 16.6666666667,
@@ -1637,7 +1637,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Distributors",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1652,7 +1652,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life & Health Insurance",
       "num_stocks": 5,
       "breadth": 0.0,
@@ -1667,7 +1667,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Supplies",
       "num_stocks": 3,
       "breadth": 0.0,
@@ -1682,7 +1682,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel Retail",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1697,7 +1697,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Timber REITs",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1712,7 +1712,7 @@
       "trend_arrow": "decelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Agricultural Products & Services",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1727,7 +1727,7 @@
       "trend_arrow": "accelerating"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "num_stocks": 10,
       "breadth": 5.0,
@@ -1742,7 +1742,7 @@
       "trend_arrow": "flat"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Brewers",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1757,7 +1757,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "num_stocks": 8,
       "breadth": 0.0,
@@ -1772,7 +1772,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Distillers & Vintners",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1787,7 +1787,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Footwear",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1802,7 +1802,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Computer & Electronics Retail",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1817,7 +1817,7 @@
       "trend_arrow": "rising"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Paper & Plastic Packaging Products & Materials",
       "num_stocks": 5,
       "breadth": 0.0,
@@ -1832,7 +1832,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel, Accessories & Luxury Goods",
       "num_stocks": 4,
       "breadth": 0.0,
@@ -1847,7 +1847,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Other Specialty Retail",
       "num_stocks": 2,
       "breadth": 0.0,
@@ -1862,7 +1862,7 @@
       "trend_arrow": "flat"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "num_stocks": 6,
       "breadth": 16.6666666667,
@@ -1877,7 +1877,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Leisure Products",
       "num_stocks": 1,
       "breadth": 0.0,
@@ -1892,7 +1892,7 @@
       "trend_arrow": "falling"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homebuilding",
       "num_stocks": 4,
       "breadth": 0.0,

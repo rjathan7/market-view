@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stocks": [
     {
       "ticker": "OMC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Advertising",
       "price": 87.5,
       "one_day_return": 0.0140224716,
@@ -15,7 +15,7 @@
     },
     {
       "ticker": "TTD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Advertising",
       "price": 15.2899999619,
       "one_day_return": -0.0135483896,
@@ -27,7 +27,7 @@
     },
     {
       "ticker": "AXON",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 445.7600097656,
       "one_day_return": 0.0112293556,
@@ -39,7 +39,7 @@
     },
     {
       "ticker": "BA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 161.1799926758,
       "one_day_return": 0.0309581454,
@@ -51,7 +51,7 @@
     },
     {
       "ticker": "GD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 374.8800048828,
       "one_day_return": 0.0203037156,
@@ -63,7 +63,7 @@
     },
     {
       "ticker": "GE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 349.2200012207,
       "one_day_return": 0.0288121574,
@@ -75,7 +75,7 @@
     },
     {
       "ticker": "HII",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 317.9800109863,
       "one_day_return": 0.0307293711,
@@ -87,7 +87,7 @@
     },
     {
       "ticker": "HWM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 246.5099945068,
       "one_day_return": 0.0255012459,
@@ -99,7 +99,7 @@
     },
     {
       "ticker": "LHX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 272.3099975586,
       "one_day_return": 0.0314381557,
@@ -111,7 +111,7 @@
     },
     {
       "ticker": "LMT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 609.8099975586,
       "one_day_return": 0.0143888895,
@@ -123,7 +123,7 @@
     },
     {
       "ticker": "NOC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 566.8300170898,
       "one_day_return": 0.0109869163,
@@ -135,7 +135,7 @@
     },
     {
       "ticker": "RTX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 205.4100036621,
       "one_day_return": 0.0183936875,
@@ -147,7 +147,7 @@
     },
     {
       "ticker": "TDG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 1279.0400390625,
       "one_day_return": 0.0083090572,
@@ -159,7 +159,7 @@
     },
     {
       "ticker": "TXT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Aerospace & Defense",
       "price": 80.2699966431,
       "one_day_return": 0.0204677461,
@@ -171,7 +171,7 @@
     },
     {
       "ticker": "DE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Agricultural & Farm Machinery",
       "price": 627.0399780273,
       "one_day_return": 0.0069211339,
@@ -183,7 +183,7 @@
     },
     {
       "ticker": "ADM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Agricultural Products & Services",
       "price": 61.1899986267,
       "one_day_return": -0.0052024013,
@@ -195,7 +195,7 @@
     },
     {
       "ticker": "BG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Agricultural Products & Services",
       "price": 87.5,
       "one_day_return": 0.0054004507,
@@ -207,7 +207,7 @@
     },
     {
       "ticker": "CHRW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Air Freight & Logistics",
       "price": 144.1499938965,
       "one_day_return": 0.0070559907,
@@ -219,19 +219,19 @@
     },
     {
       "ticker": "EXPD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Air Freight & Logistics",
-      "price": 199.3699951172,
-      "one_day_return": 0.0146571812,
-      "one_week_return": -0.0060820641,
-      "one_month_return": 0.0450804144,
+      "price": 199.2700042725,
+      "one_day_return": -0.0009024451,
+      "one_week_return": -0.0004514263,
+      "one_month_return": 0.0317386606,
       "above_ma50": 1,
       "near_52w_high": 1,
       "near_52w_low": 0
     },
     {
       "ticker": "FDX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Air Freight & Logistics",
       "price": 303.0700073242,
       "one_day_return": 0.0063421558,
@@ -243,7 +243,7 @@
     },
     {
       "ticker": "UPS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Air Freight & Logistics",
       "price": 112.3399963379,
       "one_day_return": 0.0222019543,
@@ -255,7 +255,7 @@
     },
     {
       "ticker": "ROST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel Retail",
       "price": 196.3000030518,
       "one_day_return": -0.0150032131,
@@ -267,7 +267,7 @@
     },
     {
       "ticker": "TJX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel Retail",
       "price": 136.3300018311,
       "one_day_return": -0.0262837856,
@@ -279,7 +279,7 @@
     },
     {
       "ticker": "LULU",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel, Accessories & Luxury Goods",
       "price": 89.9400024414,
       "one_day_return": -0.0079417736,
@@ -291,7 +291,7 @@
     },
     {
       "ticker": "NKE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel, Accessories & Luxury Goods",
       "price": 32.3899993896,
       "one_day_return": 0.0201574611,
@@ -303,7 +303,7 @@
     },
     {
       "ticker": "RL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel, Accessories & Luxury Goods",
       "price": 380.3900146484,
       "one_day_return": -0.0280055993,
@@ -315,7 +315,7 @@
     },
     {
       "ticker": "TPR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Apparel, Accessories & Luxury Goods",
       "price": 123.1399993896,
       "one_day_return": 0.0165937603,
@@ -327,7 +327,7 @@
     },
     {
       "ticker": "ADBE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 202.6100006104,
       "one_day_return": -0.0120922316,
@@ -339,7 +339,7 @@
     },
     {
       "ticker": "ADSK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 215.9700012207,
       "one_day_return": -0.030481206,
@@ -351,7 +351,7 @@
     },
     {
       "ticker": "APP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 496.1600036621,
       "one_day_return": 0.0090500748,
@@ -363,7 +363,7 @@
     },
     {
       "ticker": "CDNS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 322.4100036621,
       "one_day_return": -0.005919844,
@@ -375,7 +375,7 @@
     },
     {
       "ticker": "CRM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 155.3500061035,
       "one_day_return": -0.0146517665,
@@ -387,7 +387,7 @@
     },
     {
       "ticker": "DDOG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 204.1399993896,
       "one_day_return": 0.0050216832,
@@ -399,7 +399,7 @@
     },
     {
       "ticker": "FICO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 614.0399780273,
       "one_day_return": -0.0301977319,
@@ -411,7 +411,7 @@
     },
     {
       "ticker": "INTU",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 276.4700012207,
       "one_day_return": -0.0046443278,
@@ -423,7 +423,7 @@
     },
     {
       "ticker": "ORCL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 120.9800033569,
       "one_day_return": 0.0043168212,
@@ -435,7 +435,7 @@
     },
     {
       "ticker": "PLTR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 207.0399932861,
       "one_day_return": 0.0136100992,
@@ -447,7 +447,7 @@
     },
     {
       "ticker": "PTC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 196.5700073242,
       "one_day_return": 0.003420181,
@@ -459,7 +459,7 @@
     },
     {
       "ticker": "SNPS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 472.5700073242,
       "one_day_return": -0.0172808132,
@@ -471,7 +471,7 @@
     },
     {
       "ticker": "TRMB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 56.2900009155,
       "one_day_return": -0.001773337,
@@ -483,7 +483,7 @@
     },
     {
       "ticker": "TYL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 404.2699890137,
       "one_day_return": -0.0086319416,
@@ -495,7 +495,7 @@
     },
     {
       "ticker": "WDAY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Application Software",
       "price": 165.4299926758,
       "one_day_return": 0.0086579978,
@@ -507,7 +507,7 @@
     },
     {
       "ticker": "AMP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 472.3200073242,
       "one_day_return": 0.0048293152,
@@ -519,7 +519,7 @@
     },
     {
       "ticker": "APO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 116.0199966431,
       "one_day_return": 0.0166490874,
@@ -531,7 +531,7 @@
     },
     {
       "ticker": "ARES",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 131.7599945068,
       "one_day_return": 0.0270481051,
@@ -543,7 +543,7 @@
     },
     {
       "ticker": "BEN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 30.9200000763,
       "one_day_return": -0.0064267596,
@@ -555,7 +555,7 @@
     },
     {
       "ticker": "BLK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 1117.8000488281,
       "one_day_return": 0.010385868,
@@ -567,7 +567,7 @@
     },
     {
       "ticker": "BNY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 140.0500030518,
       "one_day_return": -0.0039826297,
@@ -579,7 +579,7 @@
     },
     {
       "ticker": "BX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 115.6100006104,
       "one_day_return": 0.0170669699,
@@ -591,7 +591,7 @@
     },
     {
       "ticker": "IVZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 27.8999996185,
       "one_day_return": 0.0028756263,
@@ -603,7 +603,7 @@
     },
     {
       "ticker": "KKR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 93.7799987793,
       "one_day_return": 0.0166955871,
@@ -615,7 +615,7 @@
     },
     {
       "ticker": "NTRS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 153.9600067139,
       "one_day_return": -0.0083729733,
@@ -627,7 +627,7 @@
     },
     {
       "ticker": "STT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 155.8300018311,
       "one_day_return": 0.0074347634,
@@ -639,7 +639,7 @@
     },
     {
       "ticker": "TROW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Asset Management & Custody Banks",
       "price": 94.0199966431,
       "one_day_return": -0.0011686031,
@@ -651,7 +651,7 @@
     },
     {
       "ticker": "F",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automobile Manufacturers",
       "price": 12.5,
       "one_day_return": 0.053962931,
@@ -663,7 +663,7 @@
     },
     {
       "ticker": "GM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automobile Manufacturers",
       "price": 91.4300003052,
       "one_day_return": 0.0743831016,
@@ -675,7 +675,7 @@
     },
     {
       "ticker": "TSLA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automobile Manufacturers",
       "price": 391.5400085449,
       "one_day_return": -0.0045508303,
@@ -687,7 +687,7 @@
     },
     {
       "ticker": "APTV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automotive Parts & Equipment",
       "price": 37.5900001526,
       "one_day_return": 0.0369655215,
@@ -699,7 +699,7 @@
     },
     {
       "ticker": "AZO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automotive Retail",
       "price": 2932.5100097656,
       "one_day_return": 0.0011300214,
@@ -711,7 +711,7 @@
     },
     {
       "ticker": "CVNA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automotive Retail",
       "price": 81.0500030518,
       "one_day_return": 0.0174491505,
@@ -723,7 +723,7 @@
     },
     {
       "ticker": "ORLY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Automotive Retail",
       "price": 86.6399993896,
       "one_day_return": 0.0047546795,
@@ -735,7 +735,7 @@
     },
     {
       "ticker": "ABBV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 287.3299865723,
       "one_day_return": 0.0075743348,
@@ -747,7 +747,7 @@
     },
     {
       "ticker": "AMGN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 470.1300048828,
       "one_day_return": -0.0113765479,
@@ -759,7 +759,7 @@
     },
     {
       "ticker": "BIIB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 297.3800048828,
       "one_day_return": -0.0045524048,
@@ -771,7 +771,7 @@
     },
     {
       "ticker": "GILD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 155.6600036621,
       "one_day_return": -0.0057485559,
@@ -783,7 +783,7 @@
     },
     {
       "ticker": "INCY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 116.2600021362,
       "one_day_return": -0.0092884223,
@@ -795,7 +795,7 @@
     },
     {
       "ticker": "MRNA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 245.6600036621,
       "one_day_return": 0.0203522565,
@@ -807,7 +807,7 @@
     },
     {
       "ticker": "REGN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 1029.8599853516,
       "one_day_return": -3.88766e-05,
@@ -819,7 +819,7 @@
     },
     {
       "ticker": "VRTX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Biotechnology",
       "price": 524.1400146484,
       "one_day_return": -0.0015620377,
@@ -831,7 +831,7 @@
     },
     {
       "ticker": "TAP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Brewers",
       "price": 36.4799995422,
       "one_day_return": -0.0127199245,
@@ -843,7 +843,7 @@
     },
     {
       "ticker": "FOX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadcasting",
       "price": 64.1299972534,
       "one_day_return": 0.0487325536,
@@ -855,7 +855,7 @@
     },
     {
       "ticker": "FOXA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadcasting",
       "price": 71.7600021362,
       "one_day_return": 0.0488161949,
@@ -867,7 +867,7 @@
     },
     {
       "ticker": "WBD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadcasting",
       "price": 30.9500007629,
       "one_day_return": 0.0,
@@ -879,7 +879,7 @@
     },
     {
       "ticker": "AMZN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadline Retail",
       "price": 269.6199951172,
       "one_day_return": 0.0198199188,
@@ -891,7 +891,7 @@
     },
     {
       "ticker": "EBAY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Broadline Retail",
       "price": 99.0500030518,
       "one_day_return": -0.0200830901,
@@ -903,7 +903,7 @@
     },
     {
       "ticker": "ALLE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 180.4400024414,
       "one_day_return": -0.0050179412,
@@ -915,7 +915,7 @@
     },
     {
       "ticker": "AOS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 60.4500007629,
       "one_day_return": -0.0067367703,
@@ -927,7 +927,7 @@
     },
     {
       "ticker": "BLDR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 47.1599998474,
       "one_day_return": -0.0023270702,
@@ -939,7 +939,7 @@
     },
     {
       "ticker": "CARR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 49.4700012207,
       "one_day_return": 0.0056922668,
@@ -951,7 +951,7 @@
     },
     {
       "ticker": "JCI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 141.5700073242,
       "one_day_return": -0.0029579418,
@@ -963,7 +963,7 @@
     },
     {
       "ticker": "LII",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 348.0,
       "one_day_return": 0.0063038362,
@@ -975,7 +975,7 @@
     },
     {
       "ticker": "MAS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 77.2399978638,
       "one_day_return": -0.0029689345,
@@ -987,7 +987,7 @@
     },
     {
       "ticker": "TT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Building Products",
       "price": 395.7699890137,
       "one_day_return": -0.0013373676,
@@ -999,7 +999,7 @@
     },
     {
       "ticker": "CHTR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cable & Satellite",
       "price": 174.9199981689,
       "one_day_return": -0.0488826345,
@@ -1011,7 +1011,7 @@
     },
     {
       "ticker": "CMCSA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cable & Satellite",
       "price": 26.2299995422,
       "one_day_return": -0.0146506869,
@@ -1023,7 +1023,7 @@
     },
     {
       "ticker": "FDXF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cargo Ground Transportation",
       "price": 120.3799972534,
       "one_day_return": -0.0052883772,
@@ -1035,7 +1035,7 @@
     },
     {
       "ticker": "JBHT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cargo Ground Transportation",
       "price": 220.7799987793,
       "one_day_return": 0.0001811782,
@@ -1047,7 +1047,7 @@
     },
     {
       "ticker": "ODFL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Cargo Ground Transportation",
       "price": 169.4600067139,
       "one_day_return": 0.0030780411,
@@ -1059,7 +1059,7 @@
     },
     {
       "ticker": "LVS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Casinos & Gaming",
       "price": 35.5800018311,
       "one_day_return": 0.0085034882,
@@ -1071,7 +1071,7 @@
     },
     {
       "ticker": "MGM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Casinos & Gaming",
       "price": 33.1300010681,
       "one_day_return": -0.012812881,
@@ -1083,7 +1083,7 @@
     },
     {
       "ticker": "WYNN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Casinos & Gaming",
       "price": 81.3399963379,
       "one_day_return": -0.0052586563,
@@ -1095,7 +1095,7 @@
     },
     {
       "ticker": "DOW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Commodity Chemicals",
       "price": 26.1100006104,
       "one_day_return": 0.0191256735,
@@ -1107,7 +1107,7 @@
     },
     {
       "ticker": "ANET",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "price": 230.6699981689,
       "one_day_return": 0.0197612789,
@@ -1119,7 +1119,7 @@
     },
     {
       "ticker": "CIEN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "price": 293.5599975586,
       "one_day_return": 0.0008523405,
@@ -1131,7 +1131,7 @@
     },
     {
       "ticker": "CSCO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "price": 131.5,
       "one_day_return": 0.0040467189,
@@ -1143,7 +1143,7 @@
     },
     {
       "ticker": "FFIV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "price": 453.5400085449,
       "one_day_return": -0.000793094,
@@ -1155,7 +1155,7 @@
     },
     {
       "ticker": "LITE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "price": 688.7800292969,
       "one_day_return": -0.0034867014,
@@ -1167,7 +1167,7 @@
     },
     {
       "ticker": "MSI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Communications Equipment",
       "price": 560.1900024414,
       "one_day_return": 0.0032415157,
@@ -1179,7 +1179,7 @@
     },
     {
       "ticker": "BBY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Computer & Electronics Retail",
       "price": 91.8799972534,
       "one_day_return": -0.0421184424,
@@ -1191,7 +1191,7 @@
     },
     {
       "ticker": "EME",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction & Engineering",
       "price": 690.299987793,
       "one_day_return": 0.0044818504,
@@ -1203,7 +1203,7 @@
     },
     {
       "ticker": "FIX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction & Engineering",
       "price": 1217.4100341797,
       "one_day_return": 2.46672e-05,
@@ -1215,7 +1215,7 @@
     },
     {
       "ticker": "J",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction & Engineering",
       "price": 145.5899963379,
       "one_day_return": -0.0017827203,
@@ -1227,7 +1227,7 @@
     },
     {
       "ticker": "PWR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction & Engineering",
       "price": 662.6400146484,
       "one_day_return": 0.0070363745,
@@ -1239,7 +1239,7 @@
     },
     {
       "ticker": "CAT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
       "price": 581.4400024414,
       "one_day_return": 0.0180876142,
@@ -1251,7 +1251,7 @@
     },
     {
       "ticker": "CMI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
       "price": 440.1099853516,
       "one_day_return": 0.0158572507,
@@ -1263,7 +1263,7 @@
     },
     {
       "ticker": "PCAR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
       "price": 103.5100021362,
       "one_day_return": -0.0009651431,
@@ -1275,7 +1275,7 @@
     },
     {
       "ticker": "WAB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
       "price": 284.1499938965,
       "one_day_return": 0.0054136254,
@@ -1287,7 +1287,7 @@
     },
     {
       "ticker": "CRH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Materials",
       "price": 87.1200027466,
       "one_day_return": 0.0150297202,
@@ -1299,7 +1299,7 @@
     },
     {
       "ticker": "MLM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Materials",
       "price": 547.2100219727,
       "one_day_return": 0.0036131461,
@@ -1311,7 +1311,7 @@
     },
     {
       "ticker": "VMC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Construction Materials",
       "price": 279.1000061035,
       "one_day_return": 0.0096223544,
@@ -1323,7 +1323,7 @@
     },
     {
       "ticker": "GRMN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Electronics",
       "price": 278.1300048828,
       "one_day_return": 0.013076405,
@@ -1335,7 +1335,7 @@
     },
     {
       "ticker": "AXP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Finance",
       "price": 299.5299987793,
       "one_day_return": -0.0089008088,
@@ -1347,7 +1347,7 @@
     },
     {
       "ticker": "COF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Finance",
       "price": 170.3699951172,
       "one_day_return": -0.0033928157,
@@ -1359,7 +1359,7 @@
     },
     {
       "ticker": "SYF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Finance",
       "price": 62.6699981689,
       "one_day_return": 0.0020786257,
@@ -1371,7 +1371,7 @@
     },
     {
       "ticker": "COST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Staples Merchandise Retail",
       "price": 1030.5600585938,
       "one_day_return": -0.0100478,
@@ -1383,7 +1383,7 @@
     },
     {
       "ticker": "DG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Staples Merchandise Retail",
       "price": 138.9900054932,
       "one_day_return": -0.0157212741,
@@ -1395,7 +1395,7 @@
     },
     {
       "ticker": "DLTR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Staples Merchandise Retail",
       "price": 145.5,
       "one_day_return": -0.0373163915,
@@ -1407,7 +1407,7 @@
     },
     {
       "ticker": "TGT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Staples Merchandise Retail",
       "price": 159.1900024414,
       "one_day_return": -0.0457951166,
@@ -1419,7 +1419,7 @@
     },
     {
       "ticker": "WMT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Consumer Staples Merchandise Retail",
       "price": 121.6600036621,
       "one_day_return": -0.0009853434,
@@ -1431,7 +1431,7 @@
     },
     {
       "ticker": "FCX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Copper",
       "price": 51.5299987793,
       "one_day_return": 0.0125761328,
@@ -1443,7 +1443,7 @@
     },
     {
       "ticker": "DLR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Data Center REITs",
       "price": 172.4199981689,
       "one_day_return": -0.0024877519,
@@ -1455,7 +1455,7 @@
     },
     {
       "ticker": "EQIX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Data Center REITs",
       "price": 1055.0200195312,
       "one_day_return": 0.0006733891,
@@ -1467,7 +1467,7 @@
     },
     {
       "ticker": "BR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Data Processing & Outsourced Services",
       "price": 192.2599945068,
       "one_day_return": 0.0039162447,
@@ -1479,7 +1479,7 @@
     },
     {
       "ticker": "BF-B",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Distillers & Vintners",
       "price": 27.2800006866,
       "one_day_return": -0.0029239738,
@@ -1491,7 +1491,7 @@
     },
     {
       "ticker": "STZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Distillers & Vintners",
       "price": 132.9499969482,
       "one_day_return": -0.0263640134,
@@ -1503,7 +1503,7 @@
     },
     {
       "ticker": "GPC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Distributors",
       "price": 116.8099975586,
       "one_day_return": 0.0139757001,
@@ -1515,7 +1515,7 @@
     },
     {
       "ticker": "POOL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Distributors",
       "price": 199.6199951172,
       "one_day_return": -0.0024486807,
@@ -1527,7 +1527,7 @@
     },
     {
       "ticker": "BAC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 46.9000015259,
       "one_day_return": 0.0073024086,
@@ -1539,7 +1539,7 @@
     },
     {
       "ticker": "C",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 110.6500015259,
       "one_day_return": 0.0019014766,
@@ -1551,7 +1551,7 @@
     },
     {
       "ticker": "JPM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 305.9299926758,
       "one_day_return": 0.0055878172,
@@ -1563,7 +1563,7 @@
     },
     {
       "ticker": "PNC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 200.1699981689,
       "one_day_return": 0.0054246916,
@@ -1575,7 +1575,7 @@
     },
     {
       "ticker": "TFC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 41.8699989319,
       "one_day_return": -0.0054631722,
@@ -1587,7 +1587,7 @@
     },
     {
       "ticker": "USB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 52.6199989319,
       "one_day_return": 0.0041984237,
@@ -1599,7 +1599,7 @@
     },
     {
       "ticker": "WFC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Banks",
       "price": 78.25,
       "one_day_return": -0.0019132847,
@@ -1611,7 +1611,7 @@
     },
     {
       "ticker": "CPRT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Support Services",
       "price": 33.4300003052,
       "one_day_return": 0.0346641561,
@@ -1623,7 +1623,7 @@
     },
     {
       "ticker": "CTAS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Support Services",
       "price": 223.0599975586,
       "one_day_return": -0.0063700294,
@@ -1635,7 +1635,7 @@
     },
     {
       "ticker": "LDOS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Diversified Support Services",
       "price": 139.3099975586,
       "one_day_return": 0.0020139451,
@@ -1647,7 +1647,7 @@
     },
     {
       "ticker": "AEP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 124.0500030518,
       "one_day_return": 0.0004032504,
@@ -1659,7 +1659,7 @@
     },
     {
       "ticker": "CEG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 280.7300109863,
       "one_day_return": 0.0257974831,
@@ -1671,7 +1671,7 @@
     },
     {
       "ticker": "DUK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 125.6399993896,
       "one_day_return": 0.001275072,
@@ -1683,7 +1683,7 @@
     },
     {
       "ticker": "EIX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 63.6500015259,
       "one_day_return": -0.0007849174,
@@ -1695,7 +1695,7 @@
     },
     {
       "ticker": "ES",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 68.8499984741,
       "one_day_return": -0.0137515989,
@@ -1707,7 +1707,7 @@
     },
     {
       "ticker": "ETR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 103.6500015259,
       "one_day_return": 0.0047498822,
@@ -1719,7 +1719,7 @@
     },
     {
       "ticker": "EVRG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 82.4599990845,
       "one_day_return": 0.0115309431,
@@ -1731,7 +1731,7 @@
     },
     {
       "ticker": "EXC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 43.3800010681,
       "one_day_return": -0.0011512603,
@@ -1743,7 +1743,7 @@
     },
     {
       "ticker": "FE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 44.9000015259,
       "one_day_return": 0.0049239306,
@@ -1755,7 +1755,7 @@
     },
     {
       "ticker": "LNT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 69.5899963379,
       "one_day_return": 0.003750101,
@@ -1767,7 +1767,7 @@
     },
     {
       "ticker": "PEG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 73.7699966431,
       "one_day_return": 0.0040832369,
@@ -1779,7 +1779,7 @@
     },
     {
       "ticker": "PPL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 32.8300018311,
       "one_day_return": 0.0,
@@ -1791,7 +1791,7 @@
     },
     {
       "ticker": "SO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 92.1399993896,
       "one_day_return": 0.0039224299,
@@ -1803,7 +1803,7 @@
     },
     {
       "ticker": "VST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 148.8999938965,
       "one_day_return": 0.0646360163,
@@ -1815,7 +1815,7 @@
     },
     {
       "ticker": "WEC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electric Utilities",
       "price": 114.9499969482,
       "one_day_return": 0.0027915877,
@@ -1827,7 +1827,7 @@
     },
     {
       "ticker": "AME",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "price": 241.4900054932,
       "one_day_return": 0.0062083562,
@@ -1839,7 +1839,7 @@
     },
     {
       "ticker": "EMR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "price": 162.6000061035,
       "one_day_return": 0.0004922584,
@@ -1851,7 +1851,7 @@
     },
     {
       "ticker": "ETN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "price": 337.0400085449,
       "one_day_return": 0.0050695182,
@@ -1863,7 +1863,7 @@
     },
     {
       "ticker": "GNRC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "price": 228.4299926758,
       "one_day_return": -0.0181388409,
@@ -1875,7 +1875,7 @@
     },
     {
       "ticker": "ROK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "price": 398.0199890137,
       "one_day_return": -0.0003265224,
@@ -1887,7 +1887,7 @@
     },
     {
       "ticker": "VRT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electrical Components & Equipment",
       "price": 195.0800018311,
       "one_day_return": 0.017048143,
@@ -1899,7 +1899,7 @@
     },
     {
       "ticker": "APH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Components",
       "price": 79.2099990845,
       "one_day_return": 0.007504405,
@@ -1911,7 +1911,7 @@
     },
     {
       "ticker": "COHR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Components",
       "price": 284.5400085449,
       "one_day_return": -0.029999277,
@@ -1923,7 +1923,7 @@
     },
     {
       "ticker": "GLW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Components",
       "price": 110.7300033569,
       "one_day_return": -0.0079734758,
@@ -1935,7 +1935,7 @@
     },
     {
       "ticker": "KEYS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Equipment & Instruments",
       "price": 329.1300048828,
       "one_day_return": -0.0109681889,
@@ -1947,7 +1947,7 @@
     },
     {
       "ticker": "ROP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Equipment & Instruments",
       "price": 450.6799926758,
       "one_day_return": -0.010342831,
@@ -1959,7 +1959,7 @@
     },
     {
       "ticker": "TDY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Equipment & Instruments",
       "price": 675.8400268555,
       "one_day_return": 0.0147900671,
@@ -1971,7 +1971,7 @@
     },
     {
       "ticker": "ZBRA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Equipment & Instruments",
       "price": 327.5299987793,
       "one_day_return": -0.0038624971,
@@ -1983,7 +1983,7 @@
     },
     {
       "ticker": "JBL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Manufacturing Services",
       "price": 311.4599914551,
       "one_day_return": -0.0047929449,
@@ -1995,7 +1995,7 @@
     },
     {
       "ticker": "TEL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Electronic Manufacturing Services",
       "price": 217.9400024414,
       "one_day_return": 0.0165112344,
@@ -2007,7 +2007,7 @@
     },
     {
       "ticker": "ROL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Environmental & Facilities Services",
       "price": 37.7999992371,
       "one_day_return": 0.0158559572,
@@ -2019,7 +2019,7 @@
     },
     {
       "ticker": "RSG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Environmental & Facilities Services",
       "price": 242.6100006104,
       "one_day_return": -0.0006178691,
@@ -2031,7 +2031,7 @@
     },
     {
       "ticker": "VLTO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Environmental & Facilities Services",
       "price": 115.6800003052,
       "one_day_return": 0.0019922335,
@@ -2043,7 +2043,7 @@
     },
     {
       "ticker": "WM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Environmental & Facilities Services",
       "price": 235.4199981689,
       "one_day_return": -0.0040191097,
@@ -2055,7 +2055,7 @@
     },
     {
       "ticker": "CF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Fertilizers & Agricultural Chemicals",
       "price": 110.9000015259,
       "one_day_return": 0.0178981609,
@@ -2067,7 +2067,7 @@
     },
     {
       "ticker": "CTVA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Fertilizers & Agricultural Chemicals",
       "price": 7.7600002289,
       "one_day_return": 0.0038810103,
@@ -2079,7 +2079,7 @@
     },
     {
       "ticker": "MOS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Fertilizers & Agricultural Chemicals",
       "price": 21.9799995422,
       "one_day_return": 0.0266230593,
@@ -2091,7 +2091,7 @@
     },
     {
       "ticker": "CBOE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 368.1300048828,
       "one_day_return": -0.0069060335,
@@ -2103,7 +2103,7 @@
     },
     {
       "ticker": "CME",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 313.8099975586,
       "one_day_return": 0.0048994453,
@@ -2115,7 +2115,7 @@
     },
     {
       "ticker": "COIN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 96.8300018311,
       "one_day_return": 0.033735494,
@@ -2127,7 +2127,7 @@
     },
     {
       "ticker": "FDS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 302.799987793,
       "one_day_return": -0.0022735591,
@@ -2139,7 +2139,7 @@
     },
     {
       "ticker": "ICE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 177.5,
       "one_day_return": 0.0067494893,
@@ -2151,7 +2151,7 @@
     },
     {
       "ticker": "MCO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 479.1400146484,
       "one_day_return": 0.0166996113,
@@ -2163,7 +2163,7 @@
     },
     {
       "ticker": "MSCI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 637.0,
       "one_day_return": 0.0019031787,
@@ -2175,7 +2175,7 @@
     },
     {
       "ticker": "NDAQ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 112.2699966431,
       "one_day_return": 8.903e-05,
@@ -2187,7 +2187,7 @@
     },
     {
       "ticker": "SPGI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Financial Exchanges & Data",
       "price": 465.4299926758,
       "one_day_return": 0.0088873609,
@@ -2199,7 +2199,7 @@
     },
     {
       "ticker": "SYY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Food Distributors",
       "price": 77.0699996948,
       "one_day_return": -0.0202136269,
@@ -2211,7 +2211,7 @@
     },
     {
       "ticker": "CASY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Food Retail",
       "price": 757.9699707031,
       "one_day_return": -0.0228568277,
@@ -2223,7 +2223,7 @@
     },
     {
       "ticker": "KR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Food Retail",
       "price": 67.3899993896,
       "one_day_return": -0.019924414,
@@ -2235,7 +2235,7 @@
     },
     {
       "ticker": "DECK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Footwear",
       "price": 75.6800003052,
       "one_day_return": -0.0002641565,
@@ -2247,7 +2247,7 @@
     },
     {
       "ticker": "ATO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Gas Utilities",
       "price": 163.4799957275,
       "one_day_return": 0.0030062594,
@@ -2259,7 +2259,7 @@
     },
     {
       "ticker": "NEM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Gold",
       "price": 106.6900024414,
       "one_day_return": 0.0053712748,
@@ -2271,7 +2271,7 @@
     },
     {
       "ticker": "CAH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Distributors",
       "price": 270.1799926758,
       "one_day_return": 0.0073824772,
@@ -2283,7 +2283,7 @@
     },
     {
       "ticker": "COR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Distributors",
       "price": 350.1400146484,
       "one_day_return": -0.0050861764,
@@ -2295,7 +2295,7 @@
     },
     {
       "ticker": "HSIC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Distributors",
       "price": 86.0999984741,
       "one_day_return": 0.0106819581,
@@ -2307,7 +2307,7 @@
     },
     {
       "ticker": "MCK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Distributors",
       "price": 1059.0400390625,
       "one_day_return": 6.61665e-05,
@@ -2319,7 +2319,7 @@
     },
     {
       "ticker": "ABT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 105.5500030518,
       "one_day_return": 0.0059087272,
@@ -2331,7 +2331,7 @@
     },
     {
       "ticker": "BAX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 25.7600002289,
       "one_day_return": 0.0003883584,
@@ -2343,7 +2343,7 @@
     },
     {
       "ticker": "BDX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 207.25,
       "one_day_return": -0.0032702963,
@@ -2355,7 +2355,7 @@
     },
     {
       "ticker": "BSX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 45.5400009155,
       "one_day_return": 0.0117752191,
@@ -2367,7 +2367,7 @@
     },
     {
       "ticker": "DXCM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 80.2900009155,
       "one_day_return": 0.0144030242,
@@ -2379,7 +2379,7 @@
     },
     {
       "ticker": "EW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 105.8499984741,
       "one_day_return": -0.0004721723,
@@ -2391,7 +2391,7 @@
     },
     {
       "ticker": "GEHC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 77.8199996948,
       "one_day_return": -0.001283348,
@@ -2403,7 +2403,7 @@
     },
     {
       "ticker": "IDXX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 719.2800292969,
       "one_day_return": 0.0120299538,
@@ -2415,7 +2415,7 @@
     },
     {
       "ticker": "ISRG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 429.8999938965,
       "one_day_return": 0.0297252723,
@@ -2427,7 +2427,7 @@
     },
     {
       "ticker": "MDT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 92.6999969482,
       "one_day_return": -0.0054715389,
@@ -2439,7 +2439,7 @@
     },
     {
       "ticker": "PODD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 142.3699951172,
       "one_day_return": 0.0334640011,
@@ -2451,7 +2451,7 @@
     },
     {
       "ticker": "RMD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 241.25,
       "one_day_return": 0.0017855355,
@@ -2463,7 +2463,7 @@
     },
     {
       "ticker": "RVTY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 158.3899993896,
       "one_day_return": 0.0021511948,
@@ -2475,7 +2475,7 @@
     },
     {
       "ticker": "STE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 248.7100067139,
       "one_day_return": -0.000120603,
@@ -2487,7 +2487,7 @@
     },
     {
       "ticker": "SYK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 291.4599914551,
       "one_day_return": 0.0038229217,
@@ -2499,7 +2499,7 @@
     },
     {
       "ticker": "ZBH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Equipment",
       "price": 102.8799972534,
       "one_day_return": -0.0079074226,
@@ -2511,7 +2511,7 @@
     },
     {
       "ticker": "HCA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Facilities",
       "price": 492.4299926758,
       "one_day_return": 0.0044261879,
@@ -2523,7 +2523,7 @@
     },
     {
       "ticker": "UHS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Facilities",
       "price": 190.1100006104,
       "one_day_return": 0.0147859738,
@@ -2535,7 +2535,7 @@
     },
     {
       "ticker": "DOC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care REITs",
       "price": 20.3400001526,
       "one_day_return": 0.0034533642,
@@ -2547,7 +2547,7 @@
     },
     {
       "ticker": "VTR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care REITs",
       "price": 90.3099975586,
       "one_day_return": 0.0066882006,
@@ -2559,7 +2559,7 @@
     },
     {
       "ticker": "WELL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care REITs",
       "price": 255.5599975586,
       "one_day_return": 0.0082455373,
@@ -2571,7 +2571,7 @@
     },
     {
       "ticker": "CI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Services",
       "price": 260.6300048828,
       "one_day_return": 0.0232019615,
@@ -2583,7 +2583,7 @@
     },
     {
       "ticker": "CVS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Services",
       "price": 79.1100006104,
       "one_day_return": 0.0012656432,
@@ -2595,7 +2595,7 @@
     },
     {
       "ticker": "DGX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Services",
       "price": 268.3399963379,
       "one_day_return": -0.0127662752,
@@ -2607,7 +2607,7 @@
     },
     {
       "ticker": "DVA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Services",
       "price": 161.6199951172,
       "one_day_return": 0.0017354579,
@@ -2619,7 +2619,7 @@
     },
     {
       "ticker": "LH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Services",
       "price": 380.4899902344,
       "one_day_return": 0.0003154695,
@@ -2631,7 +2631,7 @@
     },
     {
       "ticker": "ALGN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Supplies",
       "price": 145.5500030518,
       "one_day_return": 0.0074059202,
@@ -2643,7 +2643,7 @@
     },
     {
       "ticker": "COO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Supplies",
       "price": 57.9900016785,
       "one_day_return": -0.0006892487,
@@ -2655,7 +2655,7 @@
     },
     {
       "ticker": "WST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Supplies",
       "price": 377.8299865723,
       "one_day_return": 0.0026537166,
@@ -2667,7 +2667,7 @@
     },
     {
       "ticker": "SOLV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Technology",
       "price": 87.7799987793,
       "one_day_return": -0.0088075745,
@@ -2679,7 +2679,7 @@
     },
     {
       "ticker": "VEEV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Health Care Technology",
       "price": 268.9200134277,
       "one_day_return": -0.0059512267,
@@ -2691,7 +2691,7 @@
     },
     {
       "ticker": "GEV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Heavy Electrical Equipment",
       "price": 822.1699829102,
       "one_day_return": 0.0055157522,
@@ -2703,7 +2703,7 @@
     },
     {
       "ticker": "HD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Home Improvement Retail",
       "price": 327.5599975586,
       "one_day_return": -0.013967533,
@@ -2715,7 +2715,7 @@
     },
     {
       "ticker": "LOW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Home Improvement Retail",
       "price": 215.6799926758,
       "one_day_return": -0.0115490573,
@@ -2727,7 +2727,7 @@
     },
     {
       "ticker": "DHI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homebuilding",
       "price": 128.2299957275,
       "one_day_return": -0.0181470924,
@@ -2739,7 +2739,7 @@
     },
     {
       "ticker": "LEN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homebuilding",
       "price": 62.8800010681,
       "one_day_return": -0.0178068671,
@@ -2751,7 +2751,7 @@
     },
     {
       "ticker": "NVR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homebuilding",
       "price": 4834.7202148438,
       "one_day_return": -0.0046281766,
@@ -2763,7 +2763,7 @@
     },
     {
       "ticker": "PHM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homebuilding",
       "price": 112.0,
       "one_day_return": -0.0171990093,
@@ -2775,7 +2775,7 @@
     },
     {
       "ticker": "WSM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Homefurnishing Retail",
       "price": 181.6300048828,
       "one_day_return": -0.0029095233,
@@ -2787,7 +2787,7 @@
     },
     {
       "ticker": "HST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotel & Resort REITs",
       "price": 23.8500003815,
       "one_day_return": -0.0074906492,
@@ -2799,7 +2799,7 @@
     },
     {
       "ticker": "VICI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotel & Resort REITs",
       "price": 23.5200004578,
       "one_day_return": 0.0017036165,
@@ -2811,7 +2811,7 @@
     },
     {
       "ticker": "ABNB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 185.1799926758,
       "one_day_return": 0.0043933264,
@@ -2823,7 +2823,7 @@
     },
     {
       "ticker": "BKNG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 151.25,
       "one_day_return": -0.0128573372,
@@ -2835,7 +2835,7 @@
     },
     {
       "ticker": "CCL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 31.0900001526,
       "one_day_return": -0.0051199951,
@@ -2847,7 +2847,7 @@
     },
     {
       "ticker": "EXPE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 236.7799987793,
       "one_day_return": 0.0077888991,
@@ -2859,7 +2859,7 @@
     },
     {
       "ticker": "HLT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 351.7699890137,
       "one_day_return": 0.003365734,
@@ -2871,7 +2871,7 @@
     },
     {
       "ticker": "MAR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 401.1199951172,
       "one_day_return": -0.0045909276,
@@ -2883,7 +2883,7 @@
     },
     {
       "ticker": "NCLH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 19.2399997711,
       "one_day_return": -0.0138390802,
@@ -2895,7 +2895,7 @@
     },
     {
       "ticker": "RCL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Hotels, Resorts & Cruise Lines",
       "price": 318.1099853516,
       "one_day_return": -0.0218922774,
@@ -2907,7 +2907,7 @@
     },
     {
       "ticker": "CHD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Household Products",
       "price": 110.3399963379,
       "one_day_return": -0.0006340669,
@@ -2919,7 +2919,7 @@
     },
     {
       "ticker": "CL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Household Products",
       "price": 94.5299987793,
       "one_day_return": -0.0070377961,
@@ -2931,7 +2931,7 @@
     },
     {
       "ticker": "CLX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Household Products",
       "price": 104.4499969482,
       "one_day_return": -0.043235333,
@@ -2943,7 +2943,7 @@
     },
     {
       "ticker": "KMB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Household Products",
       "price": 102.5899963379,
       "one_day_return": -0.0023340026,
@@ -2955,7 +2955,7 @@
     },
     {
       "ticker": "ADP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Human Resource & Employment Services",
       "price": 307.7600097656,
       "one_day_return": -0.0104815747,
@@ -2967,7 +2967,7 @@
     },
     {
       "ticker": "PAYX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Human Resource & Employment Services",
       "price": 107.4599990845,
       "one_day_return": -0.0214005876,
@@ -2979,7 +2979,7 @@
     },
     {
       "ticker": "ACN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "IT Consulting & Other Services",
       "price": 218.7100067139,
       "one_day_return": -0.0154849754,
@@ -2991,7 +2991,7 @@
     },
     {
       "ticker": "CTSH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "IT Consulting & Other Services",
       "price": 60.2400016785,
       "one_day_return": 0.0088762787,
@@ -3003,7 +3003,7 @@
     },
     {
       "ticker": "IBM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "IT Consulting & Other Services",
       "price": 281.4400024414,
       "one_day_return": 0.0175718277,
@@ -3015,7 +3015,7 @@
     },
     {
       "ticker": "IT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "IT Consulting & Other Services",
       "price": 170.5700073242,
       "one_day_return": -0.0219609329,
@@ -3027,7 +3027,7 @@
     },
     {
       "ticker": "AES",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Independent Power Producers & Energy Traders",
       "price": 15.0399999619,
       "one_day_return": 0.0,
@@ -3039,7 +3039,7 @@
     },
     {
       "ticker": "NRG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Independent Power Producers & Energy Traders",
       "price": 109.0800018311,
       "one_day_return": 0.0180121351,
@@ -3051,7 +3051,7 @@
     },
     {
       "ticker": "HON",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Conglomerates",
       "price": 229.6000061035,
       "one_day_return": 0.0092307961,
@@ -3063,7 +3063,7 @@
     },
     {
       "ticker": "MMM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Conglomerates",
       "price": 185.2299957275,
       "one_day_return": -0.0010785577,
@@ -3075,7 +3075,7 @@
     },
     {
       "ticker": "APD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Gases",
       "price": 291.0899963379,
       "one_day_return": 0.0061177553,
@@ -3087,7 +3087,7 @@
     },
     {
       "ticker": "LIN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Gases",
       "price": 500.5,
       "one_day_return": 0.0128503616,
@@ -3099,7 +3099,7 @@
     },
     {
       "ticker": "DOV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 197.3600006104,
       "one_day_return": -0.0037857756,
@@ -3111,7 +3111,7 @@
     },
     {
       "ticker": "FTV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 64.3799972534,
       "one_day_return": -0.0012411082,
@@ -3123,7 +3123,7 @@
     },
     {
       "ticker": "GWW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 1421.3100585938,
       "one_day_return": -0.0041548245,
@@ -3135,7 +3135,7 @@
     },
     {
       "ticker": "HUBB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 440.1099853516,
       "one_day_return": 0.0108176195,
@@ -3147,7 +3147,7 @@
     },
     {
       "ticker": "IEX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 232.1499938965,
       "one_day_return": 0.0048043657,
@@ -3159,7 +3159,7 @@
     },
     {
       "ticker": "IR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 85.0400009155,
       "one_day_return": 0.0186870807,
@@ -3171,7 +3171,7 @@
     },
     {
       "ticker": "ITW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 274.7300109863,
       "one_day_return": 0.0038732689,
@@ -3183,7 +3183,7 @@
     },
     {
       "ticker": "NDSN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 328.1199951172,
       "one_day_return": 0.0109375103,
@@ -3195,7 +3195,7 @@
     },
     {
       "ticker": "OTIS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 69.7099990845,
       "one_day_return": 0.0148492736,
@@ -3207,7 +3207,7 @@
     },
     {
       "ticker": "PH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 946.0200195312,
       "one_day_return": 0.0067362823,
@@ -3219,7 +3219,7 @@
     },
     {
       "ticker": "PNR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 65.6299972534,
       "one_day_return": 0.0145307586,
@@ -3231,7 +3231,7 @@
     },
     {
       "ticker": "SNA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 344.0299987793,
       "one_day_return": 0.0101298149,
@@ -3243,7 +3243,7 @@
     },
     {
       "ticker": "SWK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 99.7699966431,
       "one_day_return": 0.0030159387,
@@ -3255,7 +3255,7 @@
     },
     {
       "ticker": "XYL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial Machinery & Supplies & Components",
       "price": 96.1100006104,
       "one_day_return": 0.0161767683,
@@ -3267,7 +3267,7 @@
     },
     {
       "ticker": "PLD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Industrial REITs",
       "price": 128.7599945068,
       "one_day_return": -0.0007760834,
@@ -3279,7 +3279,7 @@
     },
     {
       "ticker": "AJG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "price": 280.3999938965,
       "one_day_return": -0.000320854,
@@ -3291,7 +3291,7 @@
     },
     {
       "ticker": "AON",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "price": 319.7399902344,
       "one_day_return": -0.0008437846,
@@ -3303,7 +3303,7 @@
     },
     {
       "ticker": "BRO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "price": 72.8099975586,
       "one_day_return": 0.0017886248,
@@ -3315,7 +3315,7 @@
     },
     {
       "ticker": "ERIE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "price": 256.549987793,
       "one_day_return": 0.0059206185,
@@ -3327,7 +3327,7 @@
     },
     {
       "ticker": "MRSH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "price": 207.5500030518,
       "one_day_return": 0.0002891588,
@@ -3339,7 +3339,7 @@
     },
     {
       "ticker": "WTW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Insurance Brokers",
       "price": 348.5400085449,
       "one_day_return": 0.0099096357,
@@ -3351,7 +3351,7 @@
     },
     {
       "ticker": "CVX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Integrated Oil & Gas",
       "price": 204.2899932861,
       "one_day_return": 0.01854707,
@@ -3363,7 +3363,7 @@
     },
     {
       "ticker": "XOM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Integrated Oil & Gas",
       "price": 155.8999938965,
       "one_day_return": 0.0103039101,
@@ -3375,7 +3375,7 @@
     },
     {
       "ticker": "T",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Integrated Telecommunication Services",
       "price": 23.5699996948,
       "one_day_return": -0.0021168985,
@@ -3387,7 +3387,7 @@
     },
     {
       "ticker": "VZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Integrated Telecommunication Services",
       "price": 50.1800003052,
       "one_day_return": 0.0013969207,
@@ -3399,7 +3399,7 @@
     },
     {
       "ticker": "EA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Home Entertainment",
       "price": 209.6999969482,
       "one_day_return": 0.0,
@@ -3411,7 +3411,7 @@
     },
     {
       "ticker": "TTWO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Home Entertainment",
       "price": 209.9700012207,
       "one_day_return": -0.0001904352,
@@ -3423,7 +3423,7 @@
     },
     {
       "ticker": "GOOG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Media & Services",
       "price": 285.8699951172,
       "one_day_return": 0.0260579669,
@@ -3435,7 +3435,7 @@
     },
     {
       "ticker": "GOOGL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Media & Services",
       "price": 290.1600036621,
       "one_day_return": 0.0271514521,
@@ -3447,7 +3447,7 @@
     },
     {
       "ticker": "META",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Interactive Media & Services",
       "price": 722.4899902344,
       "one_day_return": 0.0140779383,
@@ -3459,7 +3459,7 @@
     },
     {
       "ticker": "AKAM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Internet Services & Infrastructure",
       "price": 119.3399963379,
       "one_day_return": 0.0014265182,
@@ -3471,7 +3471,7 @@
     },
     {
       "ticker": "GDDY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Internet Services & Infrastructure",
       "price": 101.2699966431,
       "one_day_return": -0.0066699394,
@@ -3483,7 +3483,7 @@
     },
     {
       "ticker": "VRSN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Internet Services & Infrastructure",
       "price": 332.6900024414,
       "one_day_return": 0.0061087759,
@@ -3495,7 +3495,7 @@
     },
     {
       "ticker": "GS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "price": 820.700012207,
       "one_day_return": -0.002697675,
@@ -3507,7 +3507,7 @@
     },
     {
       "ticker": "HOOD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "price": 75.0500030518,
       "one_day_return": 0.0261143516,
@@ -3519,7 +3519,7 @@
     },
     {
       "ticker": "IBKR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "price": 83.0299987793,
       "one_day_return": 0.0204005896,
@@ -3531,7 +3531,7 @@
     },
     {
       "ticker": "MS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "price": 168.3999938965,
       "one_day_return": 0.0011294642,
@@ -3543,7 +3543,7 @@
     },
     {
       "ticker": "RJF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "price": 152.8099975586,
       "one_day_return": 0.0079814737,
@@ -3555,7 +3555,7 @@
     },
     {
       "ticker": "SCHW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Investment Banking & Brokerage",
       "price": 94.0400009155,
       "one_day_return": 0.0135805362,
@@ -3567,7 +3567,7 @@
     },
     {
       "ticker": "HAS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Leisure Products",
       "price": 105.0699996948,
       "one_day_return": -0.0649639839,
@@ -3579,7 +3579,7 @@
     },
     {
       "ticker": "AFL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life & Health Insurance",
       "price": 113.9100036621,
       "one_day_return": 0.0024641945,
@@ -3591,7 +3591,7 @@
     },
     {
       "ticker": "GL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life & Health Insurance",
       "price": 140.3699951172,
       "one_day_return": 0.0142341135,
@@ -3603,7 +3603,7 @@
     },
     {
       "ticker": "MET",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life & Health Insurance",
       "price": 90.4800033569,
       "one_day_return": 0.012987054,
@@ -3615,7 +3615,7 @@
     },
     {
       "ticker": "PFG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life & Health Insurance",
       "price": 96.5800018311,
       "one_day_return": 0.0084578179,
@@ -3627,7 +3627,7 @@
     },
     {
       "ticker": "PRU",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life & Health Insurance",
       "price": 108.9599990845,
       "one_day_return": 0.0121690436,
@@ -3639,7 +3639,7 @@
     },
     {
       "ticker": "A",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 186.8600006104,
       "one_day_return": 0.0123523608,
@@ -3651,7 +3651,7 @@
     },
     {
       "ticker": "CRL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 350.0700073242,
       "one_day_return": 0.0127582122,
@@ -3663,7 +3663,7 @@
     },
     {
       "ticker": "DHR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 238.5,
       "one_day_return": 0.0228588664,
@@ -3675,7 +3675,7 @@
     },
     {
       "ticker": "IQV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 272.0,
       "one_day_return": 0.0114908196,
@@ -3687,7 +3687,7 @@
     },
     {
       "ticker": "MTD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 1683.1300048828,
       "one_day_return": 0.0099486697,
@@ -3699,7 +3699,7 @@
     },
     {
       "ticker": "TECH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 72.9899978638,
       "one_day_return": 0.0,
@@ -3711,7 +3711,7 @@
     },
     {
       "ticker": "TMO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 721.5700073242,
       "one_day_return": 0.0128861894,
@@ -3723,7 +3723,7 @@
     },
     {
       "ticker": "WAT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Life Sciences Tools & Services",
       "price": 487.0,
       "one_day_return": 0.0076765325,
@@ -3735,7 +3735,7 @@
     },
     {
       "ticker": "CNC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Managed Health Care",
       "price": 64.1500015259,
       "one_day_return": 0.0288693359,
@@ -3747,7 +3747,7 @@
     },
     {
       "ticker": "ELV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Managed Health Care",
       "price": 378.8699951172,
       "one_day_return": 0.0217912737,
@@ -3759,7 +3759,7 @@
     },
     {
       "ticker": "HUM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Managed Health Care",
       "price": 439.9100036621,
       "one_day_return": 0.0188998348,
@@ -3771,7 +3771,7 @@
     },
     {
       "ticker": "UNH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Managed Health Care",
       "price": 348.7300109863,
       "one_day_return": 0.0041753404,
@@ -3783,7 +3783,7 @@
     },
     {
       "ticker": "BALL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Metal, Glass & Plastic Containers",
       "price": 62.7099990845,
       "one_day_return": 0.0059351769,
@@ -3795,7 +3795,7 @@
     },
     {
       "ticker": "DIS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Movies & Entertainment",
       "price": 130.7299957275,
       "one_day_return": 0.0124690263,
@@ -3807,7 +3807,7 @@
     },
     {
       "ticker": "LYV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Movies & Entertainment",
       "price": 190.8500061035,
       "one_day_return": 0.0014692699,
@@ -3819,7 +3819,7 @@
     },
     {
       "ticker": "NFLX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Movies & Entertainment",
       "price": 63.0699996948,
       "one_day_return": 0.0250284568,
@@ -3831,7 +3831,7 @@
     },
     {
       "ticker": "PSKY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Movies & Entertainment",
       "price": 9.7749996185,
       "one_day_return": 0.4146164739,
@@ -3843,7 +3843,7 @@
     },
     {
       "ticker": "TKO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Movies & Entertainment",
       "price": 220.3999938965,
       "one_day_return": 0.0353250133,
@@ -3855,7 +3855,7 @@
     },
     {
       "ticker": "AVB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "price": 68.1399993896,
       "one_day_return": 0.0202125836,
@@ -3867,7 +3867,7 @@
     },
     {
       "ticker": "CPT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "price": 97.7300033569,
       "one_day_return": 0.0086696663,
@@ -3879,7 +3879,7 @@
     },
     {
       "ticker": "EQR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "price": 63.6599998474,
       "one_day_return": 0.0,
@@ -3891,7 +3891,7 @@
     },
     {
       "ticker": "ESS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "price": 271.4800109863,
       "one_day_return": 0.0041797849,
@@ -3903,7 +3903,7 @@
     },
     {
       "ticker": "MAA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "price": 118.3399963379,
       "one_day_return": 0.0114529602,
@@ -3915,7 +3915,7 @@
     },
     {
       "ticker": "UDR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Family Residential REITs",
       "price": 37.1899986267,
       "one_day_return": 0.0032370902,
@@ -3927,7 +3927,7 @@
     },
     {
       "ticker": "BRK-B",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Sector Holdings",
       "price": 577.7399902344,
       "one_day_return": 0.002724903,
@@ -3939,7 +3939,7 @@
     },
     {
       "ticker": "AEE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 107.1800003052,
       "one_day_return": 0.0043103362,
@@ -3951,7 +3951,7 @@
     },
     {
       "ticker": "CMS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 69.0999984741,
       "one_day_return": 0.0026117282,
@@ -3963,7 +3963,7 @@
     },
     {
       "ticker": "CNP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 39.8800010681,
       "one_day_return": 0.0027659193,
@@ -3975,7 +3975,7 @@
     },
     {
       "ticker": "D",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 65.4800033569,
       "one_day_return": 0.0015296131,
@@ -3987,7 +3987,7 @@
     },
     {
       "ticker": "DTE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 133.1100006104,
       "one_day_return": -0.0023608951,
@@ -3999,7 +3999,7 @@
     },
     {
       "ticker": "ED",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 114.75,
       "one_day_return": -0.0018267144,
@@ -4011,7 +4011,7 @@
     },
     {
       "ticker": "NEE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 82.2300033569,
       "one_day_return": -0.0001215285,
@@ -4023,7 +4023,7 @@
     },
     {
       "ticker": "NI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 42.9099998474,
       "one_day_return": 0.0056246002,
@@ -4035,7 +4035,7 @@
     },
     {
       "ticker": "PCG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 14.6899995804,
       "one_day_return": -0.0020380901,
@@ -4047,7 +4047,7 @@
     },
     {
       "ticker": "PNW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 98.8499984741,
       "one_day_return": 0.0026372061,
@@ -4059,7 +4059,7 @@
     },
     {
       "ticker": "SRE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 78.0500030518,
       "one_day_return": 0.0006410648,
@@ -4071,7 +4071,7 @@
     },
     {
       "ticker": "XEL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-Utilities",
       "price": 78.2200012207,
       "one_day_return": 0.0033350711,
@@ -4083,7 +4083,7 @@
     },
     {
       "ticker": "AIG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-line Insurance",
       "price": 75.2799987793,
       "one_day_return": 0.0107410766,
@@ -4095,7 +4095,7 @@
     },
     {
       "ticker": "AIZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-line Insurance",
       "price": 300.4899902344,
       "one_day_return": 0.0019004294,
@@ -4107,7 +4107,7 @@
     },
     {
       "ticker": "L",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Multi-line Insurance",
       "price": 103.9199981689,
       "one_day_return": 0.0076602437,
@@ -4119,7 +4119,7 @@
     },
     {
       "ticker": "ARE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Office REITs",
       "price": 39.3800010681,
       "one_day_return": 0.0249870626,
@@ -4131,7 +4131,7 @@
     },
     {
       "ticker": "BXP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Office REITs",
       "price": 62.9900016785,
       "one_day_return": 0.0038247279,
@@ -4143,7 +4143,7 @@
     },
     {
       "ticker": "BKR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Equipment & Services",
       "price": 48.0800018311,
       "one_day_return": 0.0186440901,
@@ -4155,7 +4155,7 @@
     },
     {
       "ticker": "HAL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Equipment & Services",
       "price": 30.0599994659,
       "one_day_return": 0.0224489747,
@@ -4167,7 +4167,7 @@
     },
     {
       "ticker": "SLB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Equipment & Services",
       "price": 45.7599983215,
       "one_day_return": 0.0209727495,
@@ -4179,7 +4179,7 @@
     },
     {
       "ticker": "APA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 40.8199996948,
       "one_day_return": 0.01340618,
@@ -4191,7 +4191,7 @@
     },
     {
       "ticker": "COP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 132.3699951172,
       "one_day_return": 0.0197211124,
@@ -4203,7 +4203,7 @@
     },
     {
       "ticker": "DVN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 42.0600013733,
       "one_day_return": 0.0276081373,
@@ -4215,7 +4215,7 @@
     },
     {
       "ticker": "EOG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 143.5700073242,
       "one_day_return": 0.0150594234,
@@ -4227,7 +4227,7 @@
     },
     {
       "ticker": "EQT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 46.3499984741,
       "one_day_return": -0.0123588712,
@@ -4239,7 +4239,7 @@
     },
     {
       "ticker": "EXE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 81.8300018311,
       "one_day_return": -0.0140963635,
@@ -4251,7 +4251,7 @@
     },
     {
       "ticker": "FANG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 171.1300048828,
       "one_day_return": 0.0075360538,
@@ -4263,7 +4263,7 @@
     },
     {
       "ticker": "OXY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 50.9799995422,
       "one_day_return": 0.0167530946,
@@ -4275,7 +4275,7 @@
     },
     {
       "ticker": "TPL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Exploration & Production",
       "price": 276.1300048828,
       "one_day_return": 0.0115392841,
@@ -4287,7 +4287,7 @@
     },
     {
       "ticker": "MPC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Refining & Marketing",
       "price": 362.5,
       "one_day_return": 0.0074761748,
@@ -4299,7 +4299,7 @@
     },
     {
       "ticker": "PSX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Refining & Marketing",
       "price": 248.6000061035,
       "one_day_return": 0.0086420452,
@@ -4311,7 +4311,7 @@
     },
     {
       "ticker": "VLO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Refining & Marketing",
       "price": 360.9800109863,
       "one_day_return": 0.0101299132,
@@ -4323,7 +4323,7 @@
     },
     {
       "ticker": "KMI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Storage & Transportation",
       "price": 33.0999984741,
       "one_day_return": 0.0175222784,
@@ -4335,7 +4335,7 @@
     },
     {
       "ticker": "OKE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Storage & Transportation",
       "price": 91.1800003052,
       "one_day_return": 0.0160463837,
@@ -4347,7 +4347,7 @@
     },
     {
       "ticker": "TRGP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Storage & Transportation",
       "price": 308.5100097656,
       "one_day_return": 0.0093241054,
@@ -4359,7 +4359,7 @@
     },
     {
       "ticker": "WMB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Oil & Gas Storage & Transportation",
       "price": 73.6800003052,
       "one_day_return": 0.0217722879,
@@ -4371,7 +4371,7 @@
     },
     {
       "ticker": "IRM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Other Specialized REITs",
       "price": 112.1699981689,
       "one_day_return": 0.0009816225,
@@ -4383,7 +4383,7 @@
     },
     {
       "ticker": "TSCO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Other Specialty Retail",
       "price": 34.6599998474,
       "one_day_return": -0.0225606108,
@@ -4395,7 +4395,7 @@
     },
     {
       "ticker": "ULTA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Other Specialty Retail",
       "price": 611.4299926758,
       "one_day_return": -0.0376788369,
@@ -4407,7 +4407,7 @@
     },
     {
       "ticker": "CAG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 12.8199996948,
       "one_day_return": -0.0115651942,
@@ -4419,7 +4419,7 @@
     },
     {
       "ticker": "CPB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 19.7700004578,
       "one_day_return": -0.0055331342,
@@ -4431,7 +4431,7 @@
     },
     {
       "ticker": "GIS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 30.0699996948,
       "one_day_return": 0.0046775606,
@@ -4443,7 +4443,7 @@
     },
     {
       "ticker": "HRL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 18.4099998474,
       "one_day_return": 0.0054615174,
@@ -4455,7 +4455,7 @@
     },
     {
       "ticker": "HSY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 167.9299926758,
       "one_day_return": -0.0049182381,
@@ -4467,7 +4467,7 @@
     },
     {
       "ticker": "KHC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 23.5400009155,
       "one_day_return": 0.0021286141,
@@ -4479,7 +4479,7 @@
     },
     {
       "ticker": "MDLZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 62.7099990845,
       "one_day_return": -0.0063381639,
@@ -4491,7 +4491,7 @@
     },
     {
       "ticker": "MKC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 45.5600013733,
       "one_day_return": -0.0343365604,
@@ -4503,7 +4503,7 @@
     },
     {
       "ticker": "SJM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 124.4800033569,
       "one_day_return": -0.0082065075,
@@ -4515,7 +4515,7 @@
     },
     {
       "ticker": "TSN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Packaged Foods & Meats",
       "price": 62.2200012207,
       "one_day_return": -0.0041613048,
@@ -4527,7 +4527,7 @@
     },
     {
       "ticker": "AMCR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Paper & Plastic Packaging Products & Materials",
       "price": 40.5999984741,
       "one_day_return": 0.0012330268,
@@ -4539,7 +4539,7 @@
     },
     {
       "ticker": "AVY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Paper & Plastic Packaging Products & Materials",
       "price": 172.4600067139,
       "one_day_return": -0.0058795771,
@@ -4551,7 +4551,7 @@
     },
     {
       "ticker": "IP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Paper & Plastic Packaging Products & Materials",
       "price": 28.8199996948,
       "one_day_return": -0.0113207522,
@@ -4563,7 +4563,7 @@
     },
     {
       "ticker": "PKG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Paper & Plastic Packaging Products & Materials",
       "price": 227.7100067139,
       "one_day_return": -0.003936809,
@@ -4575,7 +4575,7 @@
     },
     {
       "ticker": "SW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Paper & Plastic Packaging Products & Materials",
       "price": 38.1199989319,
       "one_day_return": -0.0007864376,
@@ -4587,7 +4587,7 @@
     },
     {
       "ticker": "DAL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Passenger Airlines",
       "price": 82.2099990845,
       "one_day_return": 0.0068585125,
@@ -4599,7 +4599,7 @@
     },
     {
       "ticker": "LUV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Passenger Airlines",
       "price": 42.2000007629,
       "one_day_return": 0.0004741692,
@@ -4611,7 +4611,7 @@
     },
     {
       "ticker": "UAL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Passenger Airlines",
       "price": 106.5100021362,
       "one_day_return": -0.0029020554,
@@ -4623,7 +4623,7 @@
     },
     {
       "ticker": "UBER",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Passenger Ground Transportation",
       "price": 60.4199981689,
       "one_day_return": 0.0098612121,
@@ -4635,7 +4635,7 @@
     },
     {
       "ticker": "EL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Personal Care Products",
       "price": 104.3300018311,
       "one_day_return": -0.0306605547,
@@ -4647,7 +4647,7 @@
     },
     {
       "ticker": "KVUE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Personal Care Products",
       "price": 19.3099994659,
       "one_day_return": -0.0127811864,
@@ -4659,7 +4659,7 @@
     },
     {
       "ticker": "PG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Personal Care Products",
       "price": 173.0599975586,
       "one_day_return": -0.0070002366,
@@ -4671,7 +4671,7 @@
     },
     {
       "ticker": "BMY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 55.75,
       "one_day_return": 0.0140051012,
@@ -4683,7 +4683,7 @@
     },
     {
       "ticker": "JNJ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 254.4299926758,
       "one_day_return": 0.0012592659,
@@ -4695,7 +4695,7 @@
     },
     {
       "ticker": "LLY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 1314.4699707031,
       "one_day_return": -0.0004030641,
@@ -4707,7 +4707,7 @@
     },
     {
       "ticker": "MRK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 136.0800018311,
       "one_day_return": 0.0004410936,
@@ -4719,7 +4719,7 @@
     },
     {
       "ticker": "PFE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 26.1100006104,
       "one_day_return": 0.0124078978,
@@ -4731,7 +4731,7 @@
     },
     {
       "ticker": "VTRS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 19.5900001526,
       "one_day_return": -0.007598765,
@@ -4743,7 +4743,7 @@
     },
     {
       "ticker": "ZTS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Pharmaceuticals",
       "price": 81.6800003052,
       "one_day_return": 0.0168056572,
@@ -4755,7 +4755,7 @@
     },
     {
       "ticker": "ACGL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 100.7799987793,
       "one_day_return": 0.0058887746,
@@ -4767,7 +4767,7 @@
     },
     {
       "ticker": "ALL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 257.7900085449,
       "one_day_return": 0.0060490882,
@@ -4779,7 +4779,7 @@
     },
     {
       "ticker": "CB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 355.3699951172,
       "one_day_return": 0.0022845148,
@@ -4791,7 +4791,7 @@
     },
     {
       "ticker": "CINF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 177.1300048828,
       "one_day_return": 0.0031715327,
@@ -4803,7 +4803,7 @@
     },
     {
       "ticker": "HIG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 125.5899963379,
       "one_day_return": 0.0102968289,
@@ -4815,7 +4815,7 @@
     },
     {
       "ticker": "PGR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 224.5200042725,
       "one_day_return": -0.0069002015,
@@ -4827,7 +4827,7 @@
     },
     {
       "ticker": "TRV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 379.0799865723,
       "one_day_return": -0.003129362,
@@ -4839,7 +4839,7 @@
     },
     {
       "ticker": "WRB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Property & Casualty Insurance",
       "price": 72.6900024414,
       "one_day_return": 0.003728311,
@@ -4851,7 +4851,7 @@
     },
     {
       "ticker": "NWS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Publishing",
       "price": 29.8799991608,
       "one_day_return": 0.0236381848,
@@ -4863,7 +4863,7 @@
     },
     {
       "ticker": "NWSA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Publishing",
       "price": 26.4200000763,
       "one_day_return": 0.0236342744,
@@ -4875,7 +4875,7 @@
     },
     {
       "ticker": "CSX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Rail Transportation",
       "price": 48.0999984741,
       "one_day_return": -0.0006233657,
@@ -4887,7 +4887,7 @@
     },
     {
       "ticker": "NSC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Rail Transportation",
       "price": 321.3699951172,
       "one_day_return": 0.012348347,
@@ -4899,7 +4899,7 @@
     },
     {
       "ticker": "UNP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Rail Transportation",
       "price": 282.6499938965,
       "one_day_return": 0.0025893177,
@@ -4911,7 +4911,7 @@
     },
     {
       "ticker": "CBRE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Real Estate Services",
       "price": 135.3699951172,
       "one_day_return": 0.0051978686,
@@ -4923,7 +4923,7 @@
     },
     {
       "ticker": "CSGP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Real Estate Services",
       "price": 33.1300010681,
       "one_day_return": 0.08765601,
@@ -4935,7 +4935,7 @@
     },
     {
       "ticker": "CFG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "price": 54.9500007629,
       "one_day_return": 0.0043867973,
@@ -4947,7 +4947,7 @@
     },
     {
       "ticker": "FITB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "price": 46.6899986267,
       "one_day_return": 0.0034386385,
@@ -4959,7 +4959,7 @@
     },
     {
       "ticker": "HBAN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "price": 13.3400001526,
       "one_day_return": 0.0083144833,
@@ -4971,7 +4971,7 @@
     },
     {
       "ticker": "KEY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "price": 17.9799995422,
       "one_day_return": 0.003908414,
@@ -4983,7 +4983,7 @@
     },
     {
       "ticker": "MTB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "price": 188.0500030518,
       "one_day_return": -0.0041834002,
@@ -4995,7 +4995,7 @@
     },
     {
       "ticker": "RF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Regional Banks",
       "price": 24.0900001526,
       "one_day_return": -0.0016576465,
@@ -5007,7 +5007,7 @@
     },
     {
       "ticker": "EG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Reinsurance",
       "price": 391.1700134277,
       "one_day_return": 0.0040040762,
@@ -5019,7 +5019,7 @@
     },
     {
       "ticker": "EFX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Research & Consulting Services",
       "price": 168.6199951172,
       "one_day_return": 0.0060258606,
@@ -5031,7 +5031,7 @@
     },
     {
       "ticker": "VRSK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Research & Consulting Services",
       "price": 206.6900024414,
       "one_day_return": -0.0010632701,
@@ -5043,7 +5043,7 @@
     },
     {
       "ticker": "CMG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Restaurants",
       "price": 36.0800018311,
       "one_day_return": 0.0097957541,
@@ -5055,7 +5055,7 @@
     },
     {
       "ticker": "DPZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Restaurants",
       "price": 365.7900085449,
       "one_day_return": -0.0067611335,
@@ -5067,7 +5067,7 @@
     },
     {
       "ticker": "DRI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Restaurants",
       "price": 241.8000030518,
       "one_day_return": -0.0145494239,
@@ -5079,7 +5079,7 @@
     },
     {
       "ticker": "MCD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Restaurants",
       "price": 281.5400085449,
       "one_day_return": -0.0037508759,
@@ -5091,7 +5091,7 @@
     },
     {
       "ticker": "SBUX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Restaurants",
       "price": 103.4400024414,
       "one_day_return": -0.013729928,
@@ -5103,7 +5103,7 @@
     },
     {
       "ticker": "YUM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Restaurants",
       "price": 162.0500030518,
       "one_day_return": -0.0217325142,
@@ -5115,7 +5115,7 @@
     },
     {
       "ticker": "FRT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Retail REITs",
       "price": 108.0999984741,
       "one_day_return": -0.006890216,
@@ -5127,7 +5127,7 @@
     },
     {
       "ticker": "KIM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Retail REITs",
       "price": 24.4599990845,
       "one_day_return": -0.0093155709,
@@ -5139,7 +5139,7 @@
     },
     {
       "ticker": "O",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Retail REITs",
       "price": 58.2299995422,
       "one_day_return": 0.0015479903,
@@ -5151,7 +5151,7 @@
     },
     {
       "ticker": "REG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Retail REITs",
       "price": 72.5599975586,
       "one_day_return": -0.0022002703,
@@ -5163,7 +5163,7 @@
     },
     {
       "ticker": "SPG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Retail REITs",
       "price": 219.5299987793,
       "one_day_return": -0.0095646072,
@@ -5175,7 +5175,7 @@
     },
     {
       "ticker": "EXR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Self-Storage REITs",
       "price": 155.1999969482,
       "one_day_return": -0.0044262136,
@@ -5187,7 +5187,7 @@
     },
     {
       "ticker": "PSA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Self-Storage REITs",
       "price": 320.5899963379,
       "one_day_return": -0.0106773386,
@@ -5199,7 +5199,7 @@
     },
     {
       "ticker": "AMAT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductor Materials & Equipment",
       "price": 317.75,
       "one_day_return": -0.0320173322,
@@ -5211,7 +5211,7 @@
     },
     {
       "ticker": "KLAC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductor Materials & Equipment",
       "price": 147.0399932861,
       "one_day_return": -0.0378223646,
@@ -5223,7 +5223,7 @@
     },
     {
       "ticker": "LRCX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductor Materials & Equipment",
       "price": 191.1300048828,
       "one_day_return": -0.0306825642,
@@ -5235,7 +5235,7 @@
     },
     {
       "ticker": "Q",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductor Materials & Equipment",
       "price": 114.5,
       "one_day_return": -0.0102861303,
@@ -5247,7 +5247,7 @@
     },
     {
       "ticker": "TER",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductor Materials & Equipment",
       "price": 244.3099975586,
       "one_day_return": -0.004766165,
@@ -5259,7 +5259,7 @@
     },
     {
       "ticker": "ADI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 368.2200012207,
       "one_day_return": 0.0029143602,
@@ -5271,7 +5271,7 @@
     },
     {
       "ticker": "AMD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 504.9400024414,
       "one_day_return": -0.0154044614,
@@ -5283,7 +5283,7 @@
     },
     {
       "ticker": "AVGO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 399.7900085449,
       "one_day_return": 0.0242359601,
@@ -5295,7 +5295,7 @@
     },
     {
       "ticker": "FSLR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 153.1499938965,
       "one_day_return": 0.0243461944,
@@ -5307,7 +5307,7 @@
     },
     {
       "ticker": "INTC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 59.2000007629,
       "one_day_return": 0.0068027471,
@@ -5319,7 +5319,7 @@
     },
     {
       "ticker": "MCHP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 64.9300003052,
       "one_day_return": 0.0065105899,
@@ -5331,7 +5331,7 @@
     },
     {
       "ticker": "MPWR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 1532.5400390625,
       "one_day_return": -0.0033362196,
@@ -5343,7 +5343,7 @@
     },
     {
       "ticker": "MU",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 800.0,
       "one_day_return": -0.0078995934,
@@ -5355,7 +5355,7 @@
     },
     {
       "ticker": "NVDA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 141.4400024414,
       "one_day_return": 0.0015578616,
@@ -5367,7 +5367,7 @@
     },
     {
       "ticker": "NXPI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 272.3500061035,
       "one_day_return": -0.0045322938,
@@ -5379,7 +5379,7 @@
     },
     {
       "ticker": "ON",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 71.0699996948,
       "one_day_return": -0.0101671772,
@@ -5391,7 +5391,7 @@
     },
     {
       "ticker": "QCOM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 165.1499938965,
       "one_day_return": -0.021913012,
@@ -5403,7 +5403,7 @@
     },
     {
       "ticker": "SWKS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 79.3000030518,
       "one_day_return": -0.0212292479,
@@ -5415,7 +5415,7 @@
     },
     {
       "ticker": "TXN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Semiconductors",
       "price": 299.0299987793,
       "one_day_return": -0.0029009508,
@@ -5427,7 +5427,7 @@
     },
     {
       "ticker": "INVH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Single-Family Residential REITs",
       "price": 27.1200008392,
       "one_day_return": 0.0014771387,
@@ -5439,7 +5439,7 @@
     },
     {
       "ticker": "KDP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
       "price": 32.6199989319,
       "one_day_return": -0.0210084265,
@@ -5451,7 +5451,7 @@
     },
     {
       "ticker": "KO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
       "price": 92.7799987793,
       "one_day_return": -0.0064253426,
@@ -5463,7 +5463,7 @@
     },
     {
       "ticker": "MNST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
       "price": 43.5699996948,
       "one_day_return": -0.0164785453,
@@ -5475,7 +5475,7 @@
     },
     {
       "ticker": "PEP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
       "price": 136.8300018311,
       "one_day_return": -0.0182248215,
@@ -5487,7 +5487,7 @@
     },
     {
       "ticker": "DASH",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialized Consumer Services",
       "price": 175.5599975586,
       "one_day_return": 0.0226597509,
@@ -5499,7 +5499,7 @@
     },
     {
       "ticker": "ALB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 84.2399978638,
       "one_day_return": 0.0364173121,
@@ -5511,7 +5511,7 @@
     },
     {
       "ticker": "DD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 150.6100006104,
       "one_day_return": -0.0230913771,
@@ -5523,7 +5523,7 @@
     },
     {
       "ticker": "ECL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 303.3900146484,
       "one_day_return": 0.0045362085,
@@ -5535,7 +5535,7 @@
     },
     {
       "ticker": "IFF",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 79.0800018311,
       "one_day_return": -0.0027742902,
@@ -5547,7 +5547,7 @@
     },
     {
       "ticker": "LYB",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 47.2999992371,
       "one_day_return": 0.0065970961,
@@ -5559,7 +5559,7 @@
     },
     {
       "ticker": "PPG",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 115.2799987793,
       "one_day_return": -0.0055210438,
@@ -5571,7 +5571,7 @@
     },
     {
       "ticker": "SHW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Specialty Chemicals",
       "price": 339.6799926758,
       "one_day_return": -0.0031986277,
@@ -5583,7 +5583,7 @@
     },
     {
       "ticker": "NUE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Steel",
       "price": 265.700012207,
       "one_day_return": -0.0036000579,
@@ -5595,7 +5595,7 @@
     },
     {
       "ticker": "STLD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Steel",
       "price": 215.5,
       "one_day_return": 0.0069623173,
@@ -5607,7 +5607,7 @@
     },
     {
       "ticker": "CRWD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "price": 256.1199951172,
       "one_day_return": 0.0038410117,
@@ -5619,7 +5619,7 @@
     },
     {
       "ticker": "FTNT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "price": 195.1300048828,
       "one_day_return": 0.027973856,
@@ -5631,7 +5631,7 @@
     },
     {
       "ticker": "GEN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "price": 32.2599983215,
       "one_day_return": 0.0081249475,
@@ -5643,7 +5643,7 @@
     },
     {
       "ticker": "MSFT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "price": 458.7600097656,
       "one_day_return": 0.0146190776,
@@ -5655,7 +5655,7 @@
     },
     {
       "ticker": "NOW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "price": 78.5899963379,
       "one_day_return": -0.0113221984,
@@ -5667,7 +5667,7 @@
     },
     {
       "ticker": "PANW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Systems Software",
       "price": 493.2600097656,
       "one_day_return": 0.0119191659,
@@ -5679,7 +5679,7 @@
     },
     {
       "ticker": "CDW",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Distributors",
       "price": 183.9299926758,
       "one_day_return": -0.0116604694,
@@ -5691,7 +5691,7 @@
     },
     {
       "ticker": "AAPL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 342.0100097656,
       "one_day_return": 0.0125828987,
@@ -5703,7 +5703,7 @@
     },
     {
       "ticker": "DELL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 355.6799926758,
       "one_day_return": 0.0040366766,
@@ -5715,7 +5715,7 @@
     },
     {
       "ticker": "HPE",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 48.4599990845,
       "one_day_return": 0.0028973384,
@@ -5727,7 +5727,7 @@
     },
     {
       "ticker": "HPQ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 31.0900001526,
       "one_day_return": 0.0415410303,
@@ -5739,7 +5739,7 @@
     },
     {
       "ticker": "NTAP",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 198.3999938965,
       "one_day_return": 0.0016660098,
@@ -5751,7 +5751,7 @@
     },
     {
       "ticker": "SMCI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 26.4500007629,
       "one_day_return": 0.0149655144,
@@ -5763,7 +5763,7 @@
     },
     {
       "ticker": "SNDK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 91.8499984741,
       "one_day_return": -0.0050910011,
@@ -5775,7 +5775,7 @@
     },
     {
       "ticker": "STX",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 611.6799926758,
       "one_day_return": -0.003080357,
@@ -5787,7 +5787,7 @@
     },
     {
       "ticker": "WDC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Technology Hardware, Storage & Peripherals",
       "price": 366.450012207,
       "one_day_return": 0.0036976337,
@@ -5799,7 +5799,7 @@
     },
     {
       "ticker": "AMT",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Telecom Tower REITs",
       "price": 199.0700073242,
       "one_day_return": 0.004085609,
@@ -5811,7 +5811,7 @@
     },
     {
       "ticker": "CCI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Telecom Tower REITs",
       "price": 89.9599990845,
       "one_day_return": -0.0007775152,
@@ -5823,7 +5823,7 @@
     },
     {
       "ticker": "SBAC",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Telecom Tower REITs",
       "price": 188.4499969482,
       "one_day_return": 0.0013283741,
@@ -5835,7 +5835,7 @@
     },
     {
       "ticker": "WY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Timber REITs",
       "price": 18.7199993134,
       "one_day_return": -0.0136986425,
@@ -5847,7 +5847,7 @@
     },
     {
       "ticker": "MO",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Tobacco",
       "price": 75.8000030518,
       "one_day_return": -0.0077234761,
@@ -5859,7 +5859,7 @@
     },
     {
       "ticker": "PM",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Tobacco",
       "price": 180.6799926758,
       "one_day_return": -0.0014369944,
@@ -5871,7 +5871,7 @@
     },
     {
       "ticker": "FAST",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Trading Companies & Distributors",
       "price": 51.4500007629,
       "one_day_return": -0.0136119457,
@@ -5883,7 +5883,7 @@
     },
     {
       "ticker": "URI",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Trading Companies & Distributors",
       "price": 1107.2399902344,
       "one_day_return": 0.0032074288,
@@ -5895,7 +5895,7 @@
     },
     {
       "ticker": "CPAY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 458.6300048828,
       "one_day_return": -0.0272752033,
@@ -5907,7 +5907,7 @@
     },
     {
       "ticker": "FIS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 24.5499992371,
       "one_day_return": 0.0148821288,
@@ -5919,7 +5919,7 @@
     },
     {
       "ticker": "FISV",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 48.7200012207,
       "one_day_return": -0.0051051663,
@@ -5931,7 +5931,7 @@
     },
     {
       "ticker": "GPN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 87.8499984741,
       "one_day_return": 0.0002276744,
@@ -5943,7 +5943,7 @@
     },
     {
       "ticker": "JKHY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 151.3600006104,
       "one_day_return": -0.0067589657,
@@ -5955,7 +5955,7 @@
     },
     {
       "ticker": "MA",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 658.9899902344,
       "one_day_return": 0.0063989043,
@@ -5967,7 +5967,7 @@
     },
     {
       "ticker": "PYPL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 55.4199981689,
       "one_day_return": 0.0009030023,
@@ -5979,7 +5979,7 @@
     },
     {
       "ticker": "V",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 432.700012207,
       "one_day_return": 0.0104855581,
@@ -5991,7 +5991,7 @@
     },
     {
       "ticker": "XYZ",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Transaction & Payment Processing Services",
       "price": 73.5199966431,
       "one_day_return": -0.0044685422,
@@ -6003,7 +6003,7 @@
     },
     {
       "ticker": "AWK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Water Utilities",
       "price": 151.5,
       "one_day_return": -0.0153386234,
@@ -6015,7 +6015,7 @@
     },
     {
       "ticker": "SATS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Wireless Telecommunication Services",
       "price": 76.3499984741,
       "one_day_return": 0.0174166707,
@@ -6027,7 +6027,7 @@
     },
     {
       "ticker": "TMUS",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "industry": "Wireless Telecommunication Services",
       "price": 168.5500030518,
       "one_day_return": 0.0217628285,
